@@ -1,0 +1,122 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    background-color: #e4eff5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+main{
+    max-width: 600px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.join-community{
+    grid-column: span 2;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 5px 5px 0 0;
+}
+
+.join-community h1{
+    color: #50aaa7;
+    font-size: x-large;
+}
+
+.join-community p:nth-of-type(1){
+    color: #cedf7f;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+.join-community p:nth-of-type(2){
+    color: #b7b9be;
+    font-size: small;
+    font-weight: 600;
+}
+
+.monthly-subscription{
+    background-color: #00b4b1;
+    padding: 2rem;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    border-radius: 0 0 0 5px;
+}
+
+.monthly-subscription h2{
+    font-size: medium;
+    font-weight: 500;
+}
+
+.monthly-subscription p:nth-of-type(1){
+    font-size: x-large;
+    font-weight: 500;
+    margin: 10px 0;
+}
+
+.monthly-subscription span{
+    color: #1dcccb;
+    font-size: small;
+    margin-left: 5px;
+}
+
+.monthly-subscription p:nth-of-type(2){
+    color: #8cd9dd;
+    font-size: small;
+}
+
+.monthly-subscription button{
+    background-color: #bfdd52;
+    border-style: none;
+    padding: 10px ;
+    margin-top: 15px;
+    color: white;
+    border-radius: 5px;
+}
+
+.why-us{
+    background-color: #00bfbc;
+    color: white;
+    padding: 2rem;
+    border-radius: 0 0 5px 0;
+}
+
+.why-us h2{
+    font-size: medium;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.why-us p{
+    color: #97dddd;
+    font-size: small;
+    line-height: 18px;
+}
+
+@media (max-width: 650px){
+    main{
+        grid-template-columns: 1fr;
+        max-width: 350px;
+    }
+
+    .join-community{
+            grid-column: span 1;
+    }
+
+    .monthly-subscription{
+        border-radius: 0;
+    }
+
+    .why-us{
+        border-radius: 0 0 0 5px;
+    }
+}
