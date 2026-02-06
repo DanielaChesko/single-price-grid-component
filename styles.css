@@ -81,6 +81,7 @@ main{
     margin-top: 15px;
     color: white;
     border-radius: 5px;
+    cursor: pointer;
 }
 
 .why-us{
